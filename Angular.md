@@ -17,7 +17,7 @@ Decorators: A decorator is a function that adds metadata to a class, its members
 * Decorators are used by TypeScript compiler.
 * Decorators are used to attach metadata to a class,objects and method.
 
-LifeCycle methods: 
+## LifeCycle methods: 
 
 `export class PeekABooDirective implements OnInit {}`
 
