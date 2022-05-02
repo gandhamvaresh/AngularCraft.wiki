@@ -17,3 +17,31 @@ Decorators: A decorator is a function that adds metadata to a class, its members
 * Decorators are used by TypeScript compiler.
 * Decorators are used to attach metadata to a class,objects and method.
 
+LifeCycle methods: 
+
+`export class PeekABooDirective implements OnInit {}`
+
+ngOnChanges(): Called before ngOnInit() (if the component has bound inputs) and whenever one or more data-bound input properties change.
+
+
+this is called before ngOninit()[If components has bounded with inputs and input properties changes ]
+
+ngOnInit(): Called after the first ngOnChanges()[ even ngOnInit() will called without  ngOnChanges also]
+
+ngDoCheck()
+ngAfterContentInit()
+ngAfterContentChecked()	
+ngAfterViewInit()
+ngAfterViewChecked()
+ngDestroy()
+
+
+
+
+
+
+
+
+
+
+
