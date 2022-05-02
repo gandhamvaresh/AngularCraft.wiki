@@ -26,14 +26,14 @@ ngOnChanges(): Called before ngOnInit() (if the component has bound inputs) and 
 
 this is called before ngOninit()[If components has bounded with inputs and input properties changes ]
 
-ngOnInit(): Called after the first ngOnChanges()[ even ngOnInit() will called without  ngOnChanges also]
+* ngOnInit(): Called after the first ngOnChanges()[ even ngOnInit() will called without  ngOnChanges also]
 
-ngDoCheck()
-ngAfterContentInit()
-ngAfterContentChecked()	
-ngAfterViewInit()
-ngAfterViewChecked()
-ngDestroy()
+* ngDoCheck()
+* ngAfterContentInit()
+* ngAfterContentChecked()	
+* ngAfterViewInit()
+* ngAfterViewChecked()
+* ngDestroy()
 
 
 
