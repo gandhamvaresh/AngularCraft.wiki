@@ -1,7 +1,6 @@
 ## Design Patterns
 
-### Singleton Patterns: is a function / class to be instantiated only once.
-Example Scenario: DataBase Connection. 
+### Singleton Patterns: is a function / class to be instantiated only once. Example Scenario: DataBase Connection. 
 
 `function DBConnect(){`
  `let dbInstance=null;`
@@ -29,5 +28,10 @@ Example Scenario: DataBase Connection.
 
 `}`
  
-
+// OUTput Execution
+`const database = DBConnect();`
+`database.open(); //Open database #1`
+`database.open(); //Open database #1`
+`database.open(); //Open database #1`
+`database.close(); //close database`
 
